@@ -1,0 +1,14 @@
+D:\.NET\Ass3\Ass3\obj\Debug\net8.0\Ass3.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET\Ass3\Ass3\obj\Debug\net8.0\Ass3.AssemblyInfoInputs.cache
+D:\.NET\Ass3\Ass3\obj\Debug\net8.0\Ass3.AssemblyInfo.cs
+D:\.NET\Ass3\Ass3\obj\Debug\net8.0\Ass3.csproj.CoreCompileInputs.cache
+D:\.NET\Ass3\Ass3\bin\Debug\net8.0\Ass3.exe
+D:\.NET\Ass3\Ass3\bin\Debug\net8.0\Ass3.deps.json
+D:\.NET\Ass3\Ass3\bin\Debug\net8.0\Ass3.runtimeconfig.json
+D:\.NET\Ass3\Ass3\bin\Debug\net8.0\Ass3.dll
+D:\.NET\Ass3\Ass3\bin\Debug\net8.0\Ass3.pdb
+D:\.NET\Ass3\Ass3\obj\Debug\net8.0\Ass3.dll
+D:\.NET\Ass3\Ass3\obj\Debug\net8.0\refint\Ass3.dll
+D:\.NET\Ass3\Ass3\obj\Debug\net8.0\Ass3.pdb
+D:\.NET\Ass3\Ass3\obj\Debug\net8.0\Ass3.genruntimeconfig.cache
+D:\.NET\Ass3\Ass3\obj\Debug\net8.0\ref\Ass3.dll
